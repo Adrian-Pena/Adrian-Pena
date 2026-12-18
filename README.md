@@ -6,14 +6,6 @@
 
 I build and operate cloud infrastructure with a focus on observability, automation, and cost efficiency.
 
-## Work at scale
-
-| **100+ AWS accounts** | **3,000+ EC2 instances · 300+ alarms** |
-| :--- | :--- |
-| Lead organization-wide observability using Datadog, CloudWatch, and Grafana. | Automated Datadog agent deployment and provisioned monitoring. |
-| **$10,000+ per month** | **25% process efficiency improvement** |
-| Reduced CloudWatch expenditure through targeted observability cost optimization. | Automated operational workflows with PowerShell; mentor peers and support onboarding. |
-
 ## Toolbox
 
 **Cloud & containers:** AWS, Kubernetes, Docker, Linux
