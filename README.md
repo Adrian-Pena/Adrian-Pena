@@ -18,7 +18,7 @@ I build and operate cloud infrastructure with a focus on observability, automati
 
 ## Beyond work
 
-I build privacy-focused micro apps designed to keep data local.
+I build privacy-focused micro apps designed to keep data local. I also manage my own home lab.
 
 ## Connect
 
